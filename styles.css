@@ -1,0 +1,136 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* left menu */
+#jumpMenu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 15%;
+  min-width: 180px;
+  height: 100vh;
+  padding: 16px;
+  background: #f4f4f4;
+  border-right: 2px solid #ccc;
+  overflow-y: auto;
+}
+
+#jumpMenu h3 {
+  margin-top: 0;
+}
+
+#jumpMenu a {
+  display: block;
+  padding: 6px 0;
+  color: #000;
+  text-decoration: none;
+}
+
+#jumpMenu a:hover {
+  text-decoration: underline;
+}
+
+/* main offset */
+main {
+  margin-left: 15%;
+  min-height: 100vh;
+}
+
+/* fixed header */
+header {
+  position: fixed;
+  top: 0;
+  left: 15%;
+  width: 85%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 14px 20px;
+  background: #fff;
+  border-bottom: 2px solid #ccc;
+  z-index: 1000;
+}
+
+header p {
+  margin: 0;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+header nav {
+  display: flex;
+  gap: 10px;
+}
+
+header button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+/* spacing for header */
+main h1 {
+  margin: 0;
+  padding: 90px 0 20px;
+  text-align: center;
+}
+
+/* article layout */
+#container {
+  padding: 0 20px 80px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+article {
+  border: 1px solid #aaa;
+  padding: 16px;
+  background: #fff;
+}
+
+article p {
+  line-height: 1.5;
+}
+
+/* bottom note */
+#thanks {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  margin: 0;
+  padding: 10px 14px;
+  background: #fff;
+  border: 1px solid #aaa;
+  z-index: 1100;
+}
+
+/* footer */
+footer {
+  padding: 20px;
+  border-top: 2px solid #ccc;
+}
+
+/* small screens */
+@media (max-width: 700px) {
+  #jumpMenu {
+    width: 220px;
+  }
+
+  main {
+    margin-left: 220px;
+  }
+
+  header {
+    left: 220px;
+    width: calc(100% - 220px);
+    flex-wrap: wrap;
+  }
+}
